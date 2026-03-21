@@ -9,6 +9,7 @@ This repository packages the existing EyeDraw reference material into a browsabl
 - domain catalogs for ophthalmology, strabismus, cardiology, ENT, and anaesthesia
 - Firebase Hosting deployment support
 
+Demo : https://eyedraw-docs-2026.web.app/
 ## Repo Description
 
 EyeDraw documentation site built with VitePress, covering architecture, integration, API reference, and clinical domain catalogs for the EyeDraw medical drawing library.
